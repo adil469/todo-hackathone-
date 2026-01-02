@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.specify/scripts/powershell/create-new-feature.ps1 -Json \"In-Memory Python Console Todo App \\(Phase I\\)\n\nTarget audience: Beginner Python developers or internal reviewers of spec-driven development\n\nFocus: Command-line todo functionality with in-memory storage, fully implemented.\n\nSuccess criteria:\n- Implements all 5 basic features: Add, Delete, Update, View, Mark Complete\n- Runs reliably in activated UV environment\n- Clean code and proper Python project structure\n- All tasks fully traceable from spec → plan → implementation\n\nConstraints:\n- In-memory storage only, no file or database persistence\n- CLI interface only\n- Python 3.13+ in UV environment\n- Development limited to Phase I features\n\nNot building:\n- Web interface or full-stack functionality\n- AI-powered features\n- Database or cloud integration\n- Advanced persistence beyond memory\" -Number 1 -ShortName \"todo-console-app\")"
+    ]
+  }
+}
